@@ -1,0 +1,86 @@
+/* General reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #74ebd5, #acb6e5);
+      }
+
+      .container {
+        background: #fff;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        text-align: center;
+      }
+
+      h1 {
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      #calculator {
+        display: grid;
+        grid-template-columns: repeat(4, 60px);
+        gap: 10px;
+        justify-content: center;
+      }
+
+      #display {
+        grid-column: span 4;
+        height: 50px;
+        padding: 10px;
+        font-size: 20px;
+        text-align: right;
+        border-radius: 8px;
+        border: 2px solid #ddd;
+        margin-bottom: 15px;
+        outline: none;
+      }
+
+      button {
+        height: 50px;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.2s;
+      }
+
+      #all {
+        background: #cbcbcb;
+        color: #333;
+      }
+
+      #all:hover {
+        background: #e0e0e0;
+      }
+
+      #equal {
+        background: #4caf50;
+        color: white;
+        grid-column: span 2;
+      }
+
+      #equal:hover {
+        background: #45a049;
+      }
+
+      #clear {
+        background: #f44336;
+        color: white;
+        grid-column: span 2;
+      }
+
+      #clear:hover {
+        background: #d32f2f;
+      }
